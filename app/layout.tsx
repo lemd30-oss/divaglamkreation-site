@@ -9,6 +9,8 @@ import './accessibility.css';
 import './hero-image-fix.css';
 import './components/site-chrome.css';
 
+const gaMeasurementId = 'G-1EMV5CKZVP';
+
 const playfair = Playfair_Display({
   subsets: ['latin'],
   display: 'swap',
@@ -87,6 +89,22 @@ export default function RootLayout({ children }: { children: ReactNode }) {
               'function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"9c697d458cc362b89abd3af114f144d0"})});',
           }}
         />
+        {process.env.VERCEL_ENV === 'production' && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${gaMeasurementId}`}
+              strategy="afterInteractive"
+            />
+            <Script id="dgk-google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){window.dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${gaMeasurementId}');
+              `}
+            </Script>
+          </>
+        )}
         <Analytics />
         <SpeedInsights />
       </body>
