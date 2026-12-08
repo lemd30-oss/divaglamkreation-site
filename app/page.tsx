@@ -44,6 +44,21 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section" id="audience-connection" aria-labelledby="audience-heading">
+        <div className="section-heading-row">
+          <div>
+            <p className="eyebrow">A space for your becoming</p>
+            <h2 id="audience-heading">For the woman finding her way back to herself.</h2>
+          </div>
+          <p className="section-intro">Somewhere between caring for others, carrying responsibilities and moving through life's seasons, you may have forgotten to make room for yourself.</p>
+        </div>
+        <p className="section-intro">DivaglamKreation is a quiet space to reconnect with your identity, deepen your faith and remember your worth.</p>
+        <div className="hero-actions">
+          <a className="button" href={links.gentleReset}>Begin Your Free 3-Day Pause</a>
+        </div>
+        <p className="section-intro"><em>You mattered before anyone was looking.</em></p>
+      </section>
+
       <section className="section shop-section" id="collection">
         <div className="section-heading-row">
           <div>
