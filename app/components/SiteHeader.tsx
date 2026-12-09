@@ -50,6 +50,7 @@ export function SiteHeader({ glowlistSignupUrl }: { glowlistSignupUrl?: string }
           <a href="/gift-guide" onClick={closeMenu}>Gift Guide</a>
           <a href="/about" onClick={closeMenu}>About</a>
           <a href="/blog" onClick={closeMenu}>Letters</a>
+          <a href="/community" onClick={closeMenu}>Community</a>
           <a href="/contact" onClick={closeMenu}>Contact</a>
           <a className="nav-cta" href={glowlistSignupUrl ?? "/glowlist"} target={glowlistSignupUrl ? "_blank" : undefined} rel={glowlistSignupUrl ? "noopener noreferrer" : undefined} onClick={closeMenu}>Join the Glowlist</a>
         </nav>
