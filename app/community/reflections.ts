@@ -10,4 +10,11 @@ export type ApprovedReflection = {
 
 export const communityPrompt = 'What is one thing you are rediscovering about yourself in this season of your life?';
 
-export const approvedReflections: ApprovedReflection[] = [];
+export const approvedReflections: ApprovedReflection[] = [
+  {
+    id: 'reflection-2026-12-09-01',
+    displayName: 'Divag',
+    text: 'Coffee and conversations always nice',
+    replies: [],
+  },
+];
