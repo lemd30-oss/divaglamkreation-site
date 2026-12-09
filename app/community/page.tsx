@@ -3,6 +3,8 @@ import { pageMetadata } from '../metadata';
 import { SiteHeader } from '../components/SiteHeader';
 import { SiteFooter } from '../components/SiteFooter';
 import { links } from '../home-content';
+import { ReflectionForm } from './ReflectionForm';
+import { approvedReflections, communityPrompt } from './reflections';
 
 export const metadata = pageMetadata(
   'Community | Know HOO You Are',
@@ -41,13 +43,36 @@ export default function CommunityPage() {
         <p className="eyebrow">Community Corner</p>
         <h2 id="corner-title">A question to sit with.</h2>
         <article className="card">
-          <p>What is one thing you are rediscovering about yourself in this season of your life?</p>
-          <p>Write your answer in your journal, or share only what feels comfortable in a conversation with us on social media.</p>
+          <h3>Coffee &amp; Conversation</h3>
+          <p>{communityPrompt}</p>
+          <p>Write privately in your journal, or share your reflection with DGK for review. You choose whether we may publish it. Please respond with kindness and honor other women’s experiences.</p>
+          <ReflectionForm prompt={communityPrompt} />
           <div className="hero-actions">
             <a className="button" href={links.facebook} target="_blank" rel="noopener noreferrer">Connect on Facebook</a>
             <a className="button secondary" href={links.instagram} target="_blank" rel="noopener noreferrer">Find us on Instagram</a>
           </div>
         </article>
+        <div style={{ marginTop: '2rem' }}>
+          <h3>Shared reflections</h3>
+          <p>Only reflections shared with permission and reviewed by DGK appear here. This is a public, moderated space, not a private members-only forum.</p>
+          {approvedReflections.length === 0 && <p>Our conversation is just beginning. Be the first to send a reflection.</p>}
+          {approvedReflections.map(item => (
+            <article className="card" key={item.id} style={{ marginBottom: '1rem', overflowWrap: 'anywhere' }}>
+              <h4>{item.displayName}</h4>
+              <p style={{ whiteSpace: 'pre-wrap' }}>{item.text}</p>
+              {item.replies.map(reply => (
+                <div className="details-card" key={reply.id}>
+                  <strong>{reply.displayName}</strong>
+                  <p style={{ whiteSpace: 'pre-wrap' }}>{reply.text}</p>
+                </div>
+              ))}
+              <details style={{ marginTop: '1rem' }}>
+                <summary style={{ cursor: 'pointer' }}>Offer a word of encouragement</summary>
+                <ReflectionForm prompt={communityPrompt} replyTo={item.id} />
+              </details>
+            </article>
+          ))}
+        </div>
       </section>
       <section className="section" aria-labelledby="letters-title">
         <p className="eyebrow">Behind the Glow</p>

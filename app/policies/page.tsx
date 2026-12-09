@@ -12,7 +12,7 @@ export default function PoliciesPage() {
       <section className="section policy-page">
         <p className="eyebrow">Customer Information</p>
         <h1>Shop policies</h1>
-        <p className="trust-note">Last updated November 20, 2026.</p>
+        <p className="trust-note">Last updated December 9, 2026.</p>
         <p>
           DivaglamKreation offers The 3-Day Pause as a free printable resource through the Glowlist and physical gifts available through our website. The Gentle Reset printed journal is being prepared for direct orders from DivaglamKreation but remains Coming Soon; Reflections is also not yet available to order. No paid downloadable journals are offered. These policies explain what customers can expect.
         </p>
@@ -75,6 +75,13 @@ export default function PoliciesPage() {
               DivaglamKreation does not sell customer contact information. Customers may unsubscribe from
               marketing messages using the link included in those messages.
             </p>
+          </article>
+
+          <article className="details-card" id="community-privacy">
+            <h2>Community participation and privacy</h2>
+            <p>The Community Corner is for adults 18 and over. Participation is optional. Reflections and encouragement are sent to DGK by email and reviewed before publication. Your email address will not be published. Only your chosen display name (or “A DGK community member”) and approved reflection may appear publicly when you expressly permit publication. Otherwise, your message is private. Sending a reflection does not sign you up for the Glowlist.</p>
+            <p>Please share kindly, avoid personal attacks, advertising, private information about others, and sensitive personal details. DGK may decline or remove contributions that do not fit this purpose. This is a public reflection space, not confidential counseling or an emergency service.</p>
+            <p>To request removal of a published contribution or ask about your message, email <a className="text-link" href="mailto:divaglamkreation@gmail.com">divaglamkreation@gmail.com</a>. Public material may have been copied or cached elsewhere, so avoid sharing details you would not want to be public.</p>
           </article>
 
           <article className="details-card" id="terms">
