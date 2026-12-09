@@ -89,6 +89,7 @@ export default function Home() {
           <p>An owl canvas asked me a question I couldn't stop thinking about: Who are you?</p>
           <p>The Glow Owl became my companion to that question, and the answer became the heart of everything I make: every woman matters.</p>
           <a className="text-link" href="/blog/it-started-with-this-owl">Read the full owl story →</a>
+          <p><a className="text-link" href="/community">Find your place in the DGK Community →</a></p>
         </div>
       </section>
 

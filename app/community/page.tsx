@@ -1,0 +1,87 @@
+import Image from 'next/image';
+import { pageMetadata } from '../metadata';
+import { SiteHeader } from '../components/SiteHeader';
+import { SiteFooter } from '../components/SiteFooter';
+import { links } from '../home-content';
+
+export const metadata = pageMetadata(
+  'Community | Know HOO You Are',
+  'A welcoming place for women rediscovering their identity, faith, and worth through reflection and conversation.',
+  '/community',
+  '/images/brand/glow-owl.png'
+);
+
+export default function CommunityPage() {
+  return (
+    <main className="site-shell" id="main-content">
+      <SiteHeader />
+      <section className="hero" aria-labelledby="community-title">
+        <div className="hero-copy">
+          <p className="eyebrow">Welcome to the DGK Community</p>
+          <h1 id="community-title">Every woman matters.</h1>
+          <p>Pull up a chair, pour a cup of coffee, and make a little room for yourself. This is a place for women rediscovering who they are through faith, creativity, and quiet reflection.</p>
+          <p><em>You mattered before anyone was looking.</em></p>
+          <div className="hero-actions">
+            <a className="button" href="/glowlist#join">Join the Glowlist</a>
+            <a className="button secondary" href="#community-corner">Reflect with us</a>
+          </div>
+        </div>
+        <div className="hero-card" style={{ textAlign: 'center' }}>
+          <Image src="/images/brand/glow-owl.png" alt="The DivaglamKreation Glow Owl" width={855} height={1186} sizes="180px" style={{ width: 'min(180px, 100%)', height: 'auto' }} priority />
+          <p className="script-accent" style={{ fontSize: '2rem', marginBottom: 0 }}>Know HOO You Are</p>
+        </div>
+      </section>
+      <section className="section" aria-labelledby="origin-title">
+        <p className="eyebrow">Know HOO You Are</p>
+        <h2 id="origin-title">It started with a question.</h2>
+        <p>Before DivaglamKreation had a name, there was a quiet creative beginning: coffee, sketching, reflection, and an owl canvas that asked, “Who are you?” That question became an invitation to remember our worth. The Glow Owl remains our companion along the way.</p>
+        <a className="button secondary" href="/blog/it-started-with-this-owl">Read the original owl story</a>
+      </section>
+      <section className="section start-section" id="community-corner" aria-labelledby="corner-title" style={{ scrollMarginTop: '100px' }}>
+        <p className="eyebrow">Community Corner</p>
+        <h2 id="corner-title">A question to sit with.</h2>
+        <article className="card">
+          <p>What is one thing you are rediscovering about yourself in this season of your life?</p>
+          <p>Write your answer in your journal, or share only what feels comfortable in a conversation with us on social media.</p>
+          <div className="hero-actions">
+            <a className="button" href={links.facebook} target="_blank" rel="noopener noreferrer">Connect on Facebook</a>
+            <a className="button secondary" href={links.instagram} target="_blank" rel="noopener noreferrer">Find us on Instagram</a>
+          </div>
+        </article>
+      </section>
+      <section className="section" aria-labelledby="letters-title">
+        <p className="eyebrow">Behind the Glow</p>
+        <h2 id="letters-title">Stories to return to.</h2>
+        <div className="blog-grid">
+          <article className="card">
+            <h3>It Started With This Owl</h3>
+            <p>The question that began our story.</p>
+            <a className="button secondary" href="/blog/it-started-with-this-owl">Read the story</a>
+          </article>
+          <article className="card">
+            <h3>The Art of Beginning Again</h3>
+            <p>One small, faithful turn toward what matters.</p>
+            <a className="button secondary" href="/blog/the-art-of-beginning-again">Read the Letter</a>
+          </article>
+          <article className="card">
+            <h3>Letters from the Glow</h3>
+            <p>Personal reflections and gentle encouragement for your own journey.</p>
+            <a className="button secondary" href="/blog">Explore the Letters</a>
+          </article>
+        </div>
+      </section>
+      <section className="section" aria-labelledby="community-join-title">
+        <div className="email-box">
+          <p className="script-accent" style={{ fontSize: '2rem' }}>Faith. Flow. Flourish.</p>
+          <h2 id="community-join-title">Stay connected through the Glowlist.</h2>
+          <p>Receive your free 3-Day Pause and Letters from the Glow twice a month. No new account is needed to read or reflect here.</p>
+          <div className="hero-actions" style={{ justifyContent: 'center' }}>
+            <a className="button" href="/glowlist#join">Join the Glowlist</a>
+            <a className="button secondary" href={links.pinterest} target="_blank" rel="noopener noreferrer">Find inspiration on Pinterest</a>
+          </div>
+        </div>
+      </section>
+      <SiteFooter />
+    </main>
+  );
+}
