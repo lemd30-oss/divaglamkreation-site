@@ -42,6 +42,7 @@ export function SiteFooter() {
 
         <div className="footer-column">
           <p className="footer-heading">Connect</p>
+          <a href="/community">Community</a>
           <a href="/glowlist">Glowlist · Free 3-Day Pause</a>
           <a href="/contact">Contact</a>
           <a href={links.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
