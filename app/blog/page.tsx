@@ -40,6 +40,11 @@ const posts = [
     description: 'A faith-rooted reminder that rest is not a reward for finishing everything.',
     href: '/blog/why-you-dont-need-to-earn-rest',
   },
+  {
+    title: 'Why I started at 55',
+    description: 'I was 55 when I began building DivaglamKreation.',
+    href: '/blog/why-i-started-at-55',
+  },
 ];
 
 export default function BlogPage() {
