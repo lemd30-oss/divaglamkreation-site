@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/gentle-reset',
     '/blog/the-art-of-beginning-again',
     '/blog/why-you-dont-need-to-earn-rest',
+    '/blog/why-i-started-at-55',
     '/dragonfly-keychain',
     '/products/the-gentle-reset',
     '/products/reflections',
