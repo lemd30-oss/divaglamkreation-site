@@ -110,6 +110,36 @@
   color: var(--dgk-brown);
 }
 
+/* Scripture quoted inside the body */
+.blog-scripture {
+  border-left: 3px solid var(--dgk-plum);
+  margin: 1.5rem 0 1.75rem;
+  padding: 0.25rem 0 0.25rem 1.25rem;
+}
+
+.blog-reading-card .blog-scripture p {
+  color: var(--dgk-brown);
+  font-family: var(--font-heading), Georgia, serif;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+/* Numbered steps inside the body */
+.blog-steps {
+  color: var(--soft-brown);
+  line-height: 1.85;
+  margin: 1rem 0 0;
+  padding-left: 1.4rem;
+}
+
+.blog-steps li {
+  font-size: 1.08rem;
+}
+
+.blog-steps li + li {
+  margin-top: 0.85rem;
+}
+
 .blog-prayer-card {
   background: var(--dgk-plum);
   border-radius: 1.25rem;

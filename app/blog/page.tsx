@@ -6,6 +6,11 @@ export const metadata = pageMetadata('Letters from the Glow', 'Faith-rooted refl
 
 const posts = [
   {
+    title: 'Your Worth Was Never a Checklist',
+    description: 'A December reflection for the woman who carried more this year than anyone saw.',
+    href: '/blog/your-worth-was-never-a-checklist',
+  },
+  {
     title: 'It Started With This Owl',
     description: 'Before DivaglamKreation had a name, an owl canvas in Germany asked a question that became part of the brand: Know HOO You Are.',
     href: '/blog/it-started-with-this-owl',
