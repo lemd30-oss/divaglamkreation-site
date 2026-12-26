@@ -49,13 +49,19 @@ export default function AboutPage() {
         </div>
         <div className="story-copy">
           <p>
-            DGK grew from coffee, sketching, reflection, self-care, and faith — the kind of small, quiet moments
-            that create room to listen inward. Those moments became a way of returning to creativity, identity,
-            and God without rushing.
+            I’m Lisa, the woman behind DivaglamKreation. I know how quickly I’ll rearrange my day for
+            someone I love, and how much thought I’ll give to keeping one appointment for myself.
+            Maybe you know that feeling, too.
           </p>
           <p>
-            The question <strong>“Who are you?”</strong> became part of that rhythm. Not who you are expected
-            to be. Not who you think you should have become by now. Who are you underneath the noise?
+            In 2015, while visiting my daughter in Germany, I saw an owl canvas with the words
+            “Know HOO You Are.” The question came home with me. Today, the Glow Owl keeps me company
+            in a question I still come back to: <em>Who are you?</em>
+          </p>
+          <p>
+            My faith makes room for that question. My journals are one way I share it. If you’ve spent
+            the morning asking what everyone else needs, pour yourself a cup of coffee and take a page
+            for yourself. You might start with one honest line: <em>Today, what I need is ____.</em>
           </p>
         </div>
       </section>
