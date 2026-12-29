@@ -26,6 +26,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const product = products.find(item => item.title === entry?.title);
   if (!entry || !product) notFound();
   const physical = slug === 'reflections' || slug === 'the-gentle-reset';
+  const reflectionsPreview = slug === 'reflections' && process.env.VERCEL_ENV === 'preview';
+  const testLink = process.env.REFLECTIONS_TEST_PAYMENT_LINK;
+  const previewCheckout = reflectionsPreview && testLink && /^https:\/\/buy\.stripe\.com\/test_[A-Za-z0-9]+$/.test(testLink) ? testLink : undefined;
   return <main className="site-shell" id="main-content">
     <SiteHeader />
     <section className="hero">
@@ -34,11 +37,21 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <h1>{product.title}</h1>
         <p>{product.description}</p>
         <p className="trust-note">{entry.format}</p>
-        <div className="hero-actions">{product.comingSoon || product.paused ? <span className="button" role="status">{product.paused ? 'Returning soon' : 'Coming Soon'}</span> : <a className="button" href={product.href} target={product.external ? '_blank' : undefined} rel={product.external ? 'noopener noreferrer' : undefined}>{product.buttonLabel}</a>}</div>
-        <p className="trust-note">{entry.note}</p>
+        <div className="hero-actions">{product.comingSoon || product.paused ? <span className="button" role="status">{product.paused ? 'Returning soon' : reflectionsPreview ? 'Preorders opening soon' : 'Coming Soon'}</span> : <a className="button" href={product.href} target={product.external ? '_blank' : undefined} rel={product.external ? 'noopener noreferrer' : undefined}>{product.buttonLabel}</a>}</div>
+        <p className="trust-note">{reflectionsPreview ? 'Preorders are being prepared. Ordering details will be confirmed before payment opens.' : entry.note}</p>
       </div>
       <aside className="hero-card"><img src={product.image} alt={product.imageAlt} style={{ display: 'block', width: '100%', maxHeight: '460px', objectFit: 'contain' }} /></aside>
     </section>
+    {reflectionsPreview ? (
+      <section className="section product-details" id="preorder" aria-labelledby="preorder-title">
+        <h2 id="preorder-title">Reflections — preorders</h2>
+        <p>A quiet place to rest, reset, and renew. This hardcover keepsake journal will be offered in a small first preorder batch, packed and shipped by DivaglamKreation.</p>
+        <p>Price, shipping costs, and the expected shipping date will be confirmed before preorders open. No live payments are being accepted.</p>
+        {previewCheckout ? (
+          <a className="button" href={previewCheckout}>Try Stripe test checkout — no real payment</a>
+        ) : null}
+      </section>
+    ) : null}
     <section className="section product-details">
       <h2>What’s inside</h2>
       <ul>{entry.inside.map(item => <li key={item}>{item}</li>)}</ul>
