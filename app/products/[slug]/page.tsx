@@ -49,9 +49,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <p>Price, shipping costs, and the expected shipping date will be confirmed before preorders open. No live payments are being accepted.</p>
         {previewCheckout ? (
           <a className="button" href={previewCheckout}>Try Stripe test checkout — no real payment</a>
-        ) : (
-          <p className="trust-note">Test checkout is not connected yet.</p>
-        )}
+        ) : null}
       </section>
     ) : null}
     <section className="section product-details">
